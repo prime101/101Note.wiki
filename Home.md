@@ -1,1 +1,1 @@
-Welcome to the pr wiki!
+Welcome!
